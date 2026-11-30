@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 220" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#30312f"/>
+      <stop offset=".53" stop-color="#191a19"/>
+      <stop offset="1" stop-color="#101211"/>
+    </linearGradient>
+    <linearGradient id="face" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#55564f"/>
+      <stop offset="1" stop-color="#181a18"/>
+    </linearGradient>
+    <filter id="grit">
+      <feTurbulence type="fractalNoise" baseFrequency=".61 .43" numOctaves="2" seed="12"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <path d="M0 0h1440v220H0z" fill="url(#base)"/>
+  <g opacity=".46">
+    <path d="m0 0 293 0-78 54-51 1-96 85-68 24z" fill="url(#face)"/>
+    <path d="m0 164 68-24 96-85 51-1 78-54 170 0-120 92-46 17-83 111H0z" fill="#272a28"/>
+    <path d="m214 220 83-111 46-17 120-92h290L627 65 569 69 428 220z" fill="#151815"/>
+    <path d="m428 220 141-151 58-4 126-65h177L827 72l-24 48-145 100z" fill="url(#face)" opacity=".45"/>
+    <path d="m658 220 145-100 24-48L930 0h200l-91 61-75 100-91 59z" fill="#202320"/>
+    <path d="m873 220 91-59 75-100 91-61h310v72l-135 22-78 53-39 73z" fill="#101310"/>
+    <path d="m1188 220 39-73 78-53 135-22v148z" fill="url(#face)" opacity=".35"/>
+  </g>
+  <g fill="none" stroke="#a39b84" stroke-width=".8" opacity=".14">
+    <path d="m0 164 68-24 96-85 51-1 78-54m-79 220 83-111 46-17 120-92m-35 220 141-151 58-4 126-65m-95 220 145-100 24-48L930 0m-57 220 91-59 75-100 91-61m58 220 39-73 78-53 135-22"/>
+    <path d="m106 220 50-62 88-52 29-49m581 163 70-37 39-52m320 89 39-54 118-45"/>
+  </g>
+  <path d="M0 0h1440v220H0z" filter="url(#grit)" opacity=".064"/>
+</svg>
