@@ -1,0 +1,37 @@
+/* Quiet, stationary material texture. Photography is from Barry-Lee's November 2 visit. */
+body{background-color:var(--zr-cream);background-image:url('assets/plaster-grain.svg');background-size:384px 384px}
+.topline,.values-band,.site-footer,.art-label{background-image:linear-gradient(#1b3027ee,#1b3027ee),url('assets/plaster-grain.svg')}
+.site-header{background:var(--zr-cream);box-shadow:none;border-bottom-color:#d0c8b5}
+.hero-surface{background-color:var(--zr-cream);background-image:linear-gradient(#f3eddfd1,#f3eddfd1),url('assets/plaster-grain.svg');background-size:384px 384px}
+.hero h1{letter-spacing:-.055em;text-shadow:none}
+.hero h1 em{font-weight:400}
+.house-frame{border-top-left-radius:100px;padding:9px;background:var(--zr-cream);border:1px solid #bcb39e;box-shadow:0 9px 26px #38281a14}
+.hero-art .house-frame{width:100%;right:0}
+.house-frame img{object-position:50% center;border-radius:inherit}
+.art-label{background:var(--zr-forest);box-shadow:none;border:1px solid #75816b;border-bottom:3px solid var(--zr-gold)}
+.art-label p{font-size:27px}
+.hero-art figcaption{right:0;font-size:8px;letter-spacing:1px;max-width:100%}
+.welcome-photo{padding:14px 14px 19px;background:#f7f1e5;border:1px solid #b9ab8b;box-shadow:4px 6px 0 #80705215}
+.welcome-photo:after{display:none}
+.welcome-photo img{height:570px;object-position:center}
+.welcome-photo figcaption{font-size:8px;letter-spacing:.8px;padding-top:16px}
+.life-section{background-color:#e6e4d4;background-image:linear-gradient(#e6e4d47a,#e6e4d47a),url('assets/plaster-grain.svg');border-block:1px solid #b8b79c;box-shadow:inset 0 2px 2px #594c3220,inset 0 -1px 0 #ffffff80}
+.belonging-section{background-image:linear-gradient(#0b100df0,#0b100df0),url('assets/plaster-grain.svg')}
+.fee-panel{background-image:linear-gradient(#e7e5d5a3,#e7e5d5a3),url('assets/plaster-grain.svg');box-shadow:3px 4px 0 #7d704318,inset 0 0 0 1px #c4bda5,inset 0 2px 3px #ffffff70}
+.life-grid article,.home-principles>div,.application-steps li{box-shadow:inset 0 1px 0 #fff5}
+.house-album{padding-bottom:90px}
+.album-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;border-top:1px solid #b8b19e;padding-top:29px;margin-bottom:26px}
+.album-heading h2{font-size:39px;margin-top:12px}
+.album-heading>p{font-size:13px;max-width:310px;color:#52614f}
+.album-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:35px;align-items:start}
+.album-grid figure{padding:12px 12px 20px;background-color:#f7f1e5;background-image:linear-gradient(#f7f1e5a3,#f7f1e5a3),url('assets/plaster-grain.svg');border:1px solid #b9ab8b;box-shadow:4px 6px 0 #80705220,inset 0 1px 0 #ffffffa6,0 10px 18px #4a3d2310}
+.album-grid figure:nth-child(2){margin-top:48px}
+.album-grid img{width:100%;height:360px;object-fit:cover}
+.album-grid figure:first-child img{object-position:center 58%}
+.album-grid figcaption{display:flex;justify-content:space-between;gap:18px;padding:16px 4px 0;font-size:12px;line-height:1.5;color:#3c4c3f}
+.album-grid figcaption span{font-size:9px;letter-spacing:1.2px;color:#626b57;white-space:nowrap}
+@media(min-width:1101px){.hero{grid-template-columns:1fr 1.18fr}}
+@media(max-width:1100px){.hero-art .house-frame{border-top-left-radius:80px}.art-label p{font-size:25px}.welcome-photo img{height:560px}.album-grid{gap:25px}.album-grid img{height:310px}}
+@media(max-width:850px){.hero-art .house-frame{border-top-left-radius:70px}.art-label p{font-size:23px}.welcome-photo img{height:620px}.album-grid img{height:290px}.album-heading h2{font-size:34px}}
+@media(max-width:620px){.hero-art{min-height:340px}.hero-art .house-frame{width:100%;right:0;border-top-left-radius:52px;height:285px}.house-frame img{object-position:50% 53%}.hero-art figcaption{right:0;font-size:7px}.art-label{padding:16px 19px;bottom:33px;max-width:245px}.art-label p{font-size:23px}.welcome-photo{padding:10px 10px 15px;max-width:100%}.welcome-photo img{height:420px}.welcome-photo figcaption{font-size:7px;line-height:1.8;padding-top:12px}.house-album{padding-bottom:57px}.album-heading{display:block;padding-top:23px;margin-bottom:23px}.album-heading h2{font-size:35px}.album-heading>p{margin-top:20px;max-width:none;font-size:14px}.album-grid{display:block}.album-grid figure{padding:10px 10px 17px}.album-grid figure:nth-child(2){margin-top:28px}.album-grid img{height:310px}.album-grid figcaption{font-size:13px;padding-top:14px}.album-grid figcaption span{font-size:8px}}
+@media print{body,.life-section,.belonging-section,.fee-panel{background-image:none}.album-grid img{height:250px}.house-album{padding-bottom:30px}.album-grid figure{break-inside:avoid}}

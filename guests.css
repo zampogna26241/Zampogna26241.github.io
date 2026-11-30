@@ -1,0 +1,441 @@
+@font-face {
+  font-family:Baskervville;
+  src:url("assets/guest-type/baskervville.woff2") format("woff2");
+  font-style:normal;
+  font-display:swap;
+}
+@font-face {
+  font-family:Baskervville;
+  src:url("assets/guest-type/baskervville-italic.woff2") format("woff2");
+  font-style:italic;
+  font-display:swap;
+}
+@font-face {
+  font-family:Cinzel;
+  src:url("assets/guest-type/cinzel.woff2") format("woff2");
+  font-weight:600 700;
+  font-display:swap;
+}
+
+.guests-page {
+  --guest-wv-blue:#071522;
+  --guest-wv-gold:#eaaa00;
+  --guest-body-type:Baskervville,var(--zr-display);
+  --guest-inscription:Cinzel,var(--zr-display);
+  --guest-gold:#e2c48f;
+  --guest-ink:#26221c;
+  --guest-coal:url("assets/appalachian-coal-seam.webp");
+  --guest-metal:linear-gradient(115deg,#775b38,#e0be85 18%,#f8e6b7 28%,#846743 51%,#d5b07c 74%,#f4d99f 87%,#6d5438);
+  --guest-divider:linear-gradient(#9d7b50 0 1px,#fff4dd 1px 2px,#b29870 2px);
+  background:#eae0ce;
+  color:var(--guest-ink);
+  font:1.125rem/var(--zr-leading-body) var(--guest-body-type);
+}
+.guest-header {
+  background:var(--guest-wv-blue);
+  color:var(--guest-wv-gold);
+  border-bottom:3px solid var(--guest-wv-gold);
+}
+.guest-header-inner {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px 30px;
+  padding-block:13px;
+}
+.guest-wordmark {
+  display:inline-flex;
+  align-items:center;
+  gap:clamp(11px,1.6vw,21px);
+  color:var(--guest-gold);
+  text-decoration:none;
+}
+.guest-crest {
+  display:block;
+  flex:none;
+  width:clamp(76px,8vw,108px);
+  height:auto;
+  filter:drop-shadow(0 3px 2px #0e0c0870);
+}
+.guest-brand-name {
+  color:var(--guest-wv-gold);
+  font:400 clamp(29px,3.4vw,45px)/.98 var(--guest-body-type);
+  letter-spacing:-.025em;
+  text-shadow:0 2px 4px #000;
+}
+.guest-wordmark small {
+  display:flex;
+  align-items:center;
+  gap:9px;
+  margin-top:7px;
+  color:var(--guest-wv-gold);
+  font:700 var(--zr-type-meta)/1.2 var(--guest-inscription);
+  letter-spacing:.22em;
+}
+.guest-wordmark small::after {content:"";width:40px;height:1px;background:var(--guest-wv-gold)}
+.guest-header nav {display:flex;align-items:center;flex-wrap:wrap;gap:0 clamp(14px,2.4vw,32px)}
+.guest-header nav a {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  color:var(--guest-wv-gold);
+  font:400 clamp(16px,1.42vw,19px)/1.2 var(--guest-body-type);
+  text-decoration:none;
+  text-shadow:0 1px 3px #000;
+}
+.guest-header nav a:hover,.guest-header nav [aria-current] {color:#fff0be;text-decoration:underline;text-decoration-color:var(--guest-wv-gold)}
+.guest-header a:focus-visible,.guest-hero a:focus-visible,.guest-footer a:focus-visible {outline-color:#ffe09b}
+
+.guest-hero {
+  background:#151412
+    linear-gradient(90deg,#151412 0%,#151412f5 34%,#151412a3 76%,#1514129e 100%);
+  background-image:
+    linear-gradient(90deg,#151412 0%,#151412f5 34%,#151412a3 76%,#1514129e 100%),
+    url("assets/appalachian-coal-seam.webp");
+  background-position:center,center 52%;
+  background-size:cover;
+  color:#f5ead5;
+}
+.guest-hero-inner {padding-block:clamp(43px,6.6vw,91px);border-bottom:1px solid #a98555}
+.guest-kicker {color:var(--guest-gold);font:700 clamp(11px,1.3vw,14px)/1.45 var(--guest-inscription);letter-spacing:.12em}
+.guest-hero h1 {
+  margin-top:15px;
+  color:#fbefd7;
+  font:400 clamp(46px,7.1vw,100px)/.99 var(--guest-body-type);
+  letter-spacing:-.047em;
+}
+.guest-hero h1 em {display:block;color:var(--guest-gold);font-weight:400}
+.guest-intro {max-width:min(100%, 680px);margin-top:22px;font-size:var(--zr-type-lead);line-height:1.55}
+.guest-intro p {text-wrap:pretty}
+.guest-intro p + p {margin-top:12px}
+.guest-motto {max-width:760px;margin-top:20px;color:var(--guest-gold);font:italic clamp(18px,1.8vw,23px)/1.5 var(--guest-body-type);text-wrap:balance}
+.guest-hero-links,.guest-offer-links {display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin-top:22px}
+.guest-primary,.guest-text-link,.guest-materials-link {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:44px;
+  font:700 var(--zr-type-support)/1.4 var(--guest-inscription);
+}
+.guest-primary span,.guest-text-link span,.guest-materials-link span,.guest-footer a span {font-family:"DejaVu Sans","Segoe UI Symbol",sans-serif}
+.guest-primary {
+  padding:9px 15px;
+  border:1px solid #ba9b69;
+  border-top-color:#ecd3a4;
+  border-bottom-color:#876744;
+  background:linear-gradient(#f0ddb6,#d7b986);
+  box-shadow:inset 0 0 0 2px #3d2d1526;
+  color:#211912;
+  text-decoration:none;
+}
+.guest-primary:hover {background:#f0deb9;text-decoration:underline}
+.guest-text-link {color:#f6e3bc}
+
+.guest-body {padding-block:clamp(43px,6.8vw,86px)}
+.guest-body > section[id],.guest-visits > article[id] {scroll-margin-top:clamp(22px,4vw,48px)}
+.guest-section-heading {
+  display:grid;
+  grid-template-columns:minmax(0,auto) minmax(12px,1fr) auto;
+  align-items:center;
+  gap:clamp(10px,2vw,22px);
+  margin-bottom:clamp(20px,3vw,34px);
+}
+.guest-section-heading::before {content:"";display:block;grid-column:2;grid-row:1;height:4px;background:var(--guest-divider)}
+.guest-section-heading h2 {grid-column:1;grid-row:1;color:#3a2b1e;font:700 clamp(1.4375rem,3vw,2.5rem)/1.2 var(--guest-inscription)}
+.guest-section-heading span {grid-column:3;grid-row:1;color:#75542f;font:26px/1 Georgia,serif}
+.guest-visits > .guest-section-heading {margin-bottom:clamp(28px,4.2vw,48px)}
+.guest-upcoming,.guest-activities {margin-bottom:clamp(50px,7vw,92px)}
+.guest-section-intro {max-width:67ch;margin-top:10px}
+.guest-upcoming .guest-event-empty {margin-top:8px;color:#5e4b38;font-style:italic}
+.guest-schedule-plans {margin-top:clamp(24px,3.4vw,42px)}
+.guest-schedule-plans h3 {color:var(--zr-forest);font:400 var(--zr-type-feature)/1.1 var(--guest-body-type)}
+.guest-activity-grid.guest-schedule-grid {grid-template-columns:repeat(3,minmax(0,1fr))}
+.guest-schedule-grid .guest-event-tag {margin:0 0 9px}
+.guest-schedule-grid h4 {margin:0;color:var(--zr-forest);font:700 var(--zr-type-subheading)/var(--zr-leading-heading) var(--guest-body-type)}
+.guest-recurring-date {color:#2b2016;font:700 var(--zr-type-support)/1.45 var(--guest-inscription)}
+.guest-upcoming .guest-schedule-links {display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:12px}
+.guest-schedule-links a {color:var(--zr-forest);font-weight:700;text-decoration:underline}
+@media (max-width:760px) {
+  .guest-activity-grid.guest-schedule-grid {grid-template-columns:minmax(0,1fr)}
+}
+.guest-event {
+  margin-top:15px;
+  border:1px solid #b7a181;
+  border-top-color:#eddbb8;
+  background:#fbf5e9 url("assets/plaster-grain.svg");
+  box-shadow:0 6px 16px #533c2510,inset 0 0 0 3px #dfc9a54d;
+}
+.guest-event {
+  display:grid;
+  grid-template-columns:minmax(155px,.36fr) minmax(0,1fr);
+  background:linear-gradient(#e3d0b2f0,#d8c1a0f0),url("assets/plaster-grain.svg") #dfc9aa;
+  color:#2e251b;
+}
+.guest-event[hidden],.guest-event-empty[hidden] {display:none}
+.guest-event-date,.guest-event-copy {padding:clamp(16px,2.5vw,28px)}
+.guest-event-copy {background:linear-gradient(#fbf5e980,#fbf5e980),url("assets/plaster-grain.svg") #fbf5e9}
+.guest-event-date {background:#a17d4e18;border-inline-end:1px solid #b7a181}
+.guest-event-date time {color:#2b2016;font:700 var(--zr-type-support)/1.45 var(--guest-inscription)}
+.guest-event-tag {
+  display:table;
+  margin-top:8px;
+  padding:3px 7px;
+  border:1px solid #a78b63;
+  background:#fbf1df;
+  color:#4d3b28;
+  font:700 var(--zr-type-meta)/1.35 var(--guest-inscription);
+}
+.guest-event-date p,.guest-event-copy p {margin-top:3px}
+.guest-event-copy h3 {color:#292016;font:700 var(--zr-type-panel)/var(--zr-leading-heading) var(--guest-body-type)}
+.guest-event-copy a {color:#352717;font-weight:700;text-decoration:underline}
+.guest-event-copy a:hover {color:#292016}
+.guest-event-copy h3 + p {margin-top:7px}
+.guest-event-copy p + p {margin-top:8px}
+.guest-woodturning-resources {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:10px 18px;
+  margin-top:clamp(16px,1.7vw,23px);
+  padding-top:14px;
+  border-top:1px solid #b79b68;
+}
+.guest-woodturning-resources .guest-woodturning-club-link {flex:0 0 6rem}
+.guest-woodturning-club-link img {width:100%;height:auto;mix-blend-mode:multiply}
+.guest-woodturning-resources p {flex:1 1 15rem}
+.guest-woodturning-resources a {color:#352717;font-weight:700}
+.guest-story-art.guest-story-video {
+  align-items:center;
+  justify-content:center;
+  padding:clamp(12px,1.65vw,22px);
+  background:#252019;
+  color:#f7e9cd;
+}
+.guest-story-video h4,.guest-story-video video,.guest-video-preview {width:min(100%,17rem)}
+.guest-story-video h4 {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  align-items:baseline;
+  gap:4px 10px;
+  margin:0 0 8px;
+  font:700 1.06rem/1.25 var(--guest-body-type);
+}
+.guest-story-video h4 span {color:var(--guest-gold);font-size:.875rem;font-weight:400}
+.guest-story-video video {
+  display:block;
+  height:auto;
+  aspect-ratio:9/16;
+  object-fit:contain;
+  border:1px solid #b7a181;
+  background:#191610;
+}
+.guest-video-preview {position:relative;display:block;border:1px solid #b7a181;background:#191610}
+.guest-video-preview img {display:block;width:100%;height:auto}
+.guest-video-preview span {
+  position:absolute;
+  left:50%;
+  top:50%;
+  transform:translate(-50%,-50%);
+  display:grid;
+  place-items:center;
+  width:64px;
+  aspect-ratio:1;
+  border:1px solid #d9b978;
+  border-radius:50%;
+  background:#191610dd;
+  color:#f7e9cd;
+  font-size:28px;
+}
+.guest-video-preview:hover span,.guest-video-preview:focus-visible span {background:#173b2a;border-color:#f7e9cd}
+.guest-story-video .guest-video-credit {width:min(100%,17rem);font-size:1rem;line-height:1.4}
+.guest-story-copy .guest-organization {margin-top:24px}
+.guest-organization a {display:inline-flex;flex-direction:column;align-items:flex-start;gap:10px;max-width:100%}
+.guest-organization img {display:block;width:min(100%,16rem);height:auto}
+.guest-woodturning-photos {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:clamp(12px,2vw,26px);
+  margin-top:clamp(40px,6.5vw,84px);
+}
+.guest-woodturning-photos figure {
+  margin:0;
+  border:1px solid #b7a181;
+  background:#f7edda;
+}
+.guest-woodturning-photos img {display:block;width:100%;height:auto}
+.guest-woodturning-photos figcaption {
+  padding:9px 11px 11px;
+  border-top:1px solid #b7a181;
+  color:#3a2b1e;
+  font-size:1rem;
+  line-height:1.36;
+}
+.guest-activity-spread {display:grid;grid-template-columns:minmax(0,.38fr) minmax(0,1fr);gap:clamp(14px,2.6vw,30px);align-items:start;margin-top:16px}
+.guest-activity-spread .guest-section-intro {margin-top:0}
+.guest-house-photo img {aspect-ratio:3/4}
+.guest-activity-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:12px;
+  margin:16px 0 0;
+  padding:0;
+  list-style:none;
+}
+.guest-activity-grid li {
+  padding:clamp(16px,2.5vw,27px);
+  border:1px solid #b7a181;
+  border-top-color:#eddbb8;
+  background:#fbf5e9 linear-gradient(#fbf5e9aa,#fbf5e9aa);
+  background-image:linear-gradient(#fbf5e9aa,#fbf5e9aa),url("assets/plaster-grain.svg");
+  box-shadow:inset 0 0 0 3px #dfc9a54d;
+}
+.guest-activity-grid h3 {color:var(--zr-forest);font:400 var(--zr-type-subheading)/var(--zr-leading-heading) var(--guest-body-type)}
+.guest-activity-grid p {margin-top:6px}
+.guest-visit + .guest-visit {
+  margin-block-start:clamp(56px,7vw,96px);
+  padding-block-start:clamp(32px,4.5vw,58px);
+  border-block-start:3px double #8f7048;
+}
+.guest-story {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(200px,.42fr);
+  border:1px solid #b7a181;
+  border-top-color:#e3d1ab;
+  border-bottom-color:#9f835b;
+  background:#fbf5e9;
+  box-shadow:0 10px 22px #533c2514,inset 0 0 0 3px #dfc9a566;
+}
+.guest-story-art {
+  display:flex;
+  flex-direction:column;
+  margin:0;
+  border-inline-start:1px solid #b79b68;
+  background:#342319;
+  color:#f5ddb1;
+}
+.guest-author-art {display:block;width:100%;height:auto;object-fit:contain}
+.guest-story-copy {align-self:center;padding:clamp(21px,4vw,48px)}
+.guest-story h3 {margin:0;color:var(--zr-forest);font:400 var(--zr-type-feature)/1.1 var(--guest-body-type);letter-spacing:-.025em}
+.guest-story p {max-width:62ch;margin-top:12px}
+.guest-story .guest-story-lede {font:400 var(--zr-type-lead)/1.4 var(--guest-body-type);color:#603c2c}
+.guest-story .guest-story-meta {
+  display:flex;
+  flex-wrap:wrap;
+  gap:2px 6px;
+  margin:0 0 12px;
+  color:#684732;
+  font:700 var(--zr-type-support)/1.4 var(--guest-inscription);
+}
+.guest-story .guest-woodturning-resources p {margin:0}
+.guest-offer {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(215px,.37fr);
+  align-items:center;
+  gap:15px 30px;
+  margin-top:clamp(25px,4vw,50px);
+  padding:clamp(22px,4vw,43px);
+  border:1px solid #a4875c;
+  border-top-color:#d4b982;
+  border-bottom-color:#5b472e;
+  background:#181818
+    linear-gradient(100deg,#111112eb,#111112ce 52%,#11111288) center/cover no-repeat;
+  background-image:linear-gradient(100deg,#111112eb,#111112ce 52%,#11111288),var(--guest-coal);
+  background-position:center,center 64%;
+  box-shadow:inset 0 0 0 3px #80613e8c;
+  color:#f4ead8;
+}
+.guest-offer h2 {color:#f3d9a5;font:400 var(--zr-type-feature)/var(--zr-leading-heading) var(--guest-body-type)}
+.guest-visits + .guest-offer {margin-block-start:clamp(56px,7vw,96px)}
+.guest-offer p {max-width:65ch;margin-top:10px}
+.guest-offer-links {justify-content:flex-start;margin-top:0}
+.guest-offer-links .guest-primary {
+  border:3px solid #c2a06a;
+  border-image:var(--guest-metal) 1;
+  box-shadow:0 0 0 1px #18120e,0 4px 10px #0008,inset 0 0 0 1px #fcf2d5;
+}
+.guest-offer-links a:focus-visible {outline-color:#ffe09b}
+.guest-materials-link {color:#f6e3bc}
+.guest-footer {
+  background:var(--guest-wv-blue);
+  color:var(--guest-wv-gold);
+  font-size:16px;
+  border-top:4px solid var(--guest-wv-gold);
+}
+.guest-footer .wrap {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px 24px;padding-block:21px}
+.guest-footer-identity p {color:var(--guest-wv-gold);font-size:clamp(19px,2.7vw,26px);line-height:1.2}
+.guest-footer-identity a {display:inline-block;margin-top:4px}
+.guest-footer a {color:var(--guest-wv-gold)}
+.guest-footer-actions {display:flex;align-items:center;flex-wrap:wrap;gap:12px 24px}
+.guest-footer .guest-primary {background:var(--guest-wv-gold);border:1px solid var(--guest-wv-gold);box-shadow:none;color:var(--guest-wv-blue);font-size:14px;text-align:center}
+.guest-footer-credit {font:700 var(--zr-type-support)/1.45 var(--guest-inscription)}
+
+@media(max-width:760px) {
+  .guests-page {--guest-coal:url("assets/appalachian-coal-seam-small.webp")}
+  .guest-hero {
+    background-image:linear-gradient(90deg,#151412f2,#151412bd),url("assets/appalachian-coal-seam-small.webp");
+  }
+  .guest-offer,.guest-activity-spread {grid-template-columns:minmax(0,1fr)}
+  .guest-house-photo {width:min(100%,260px)}
+  .guest-woodturning-photos {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:535px) {
+  .guest-header-inner {gap:6px 18px}
+  .guest-header nav {gap:0 14px}
+  .guest-event {grid-template-columns:minmax(0,1fr)}
+  .guest-event-date {display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 14px;border-inline-end:0;border-bottom:1px solid #b7a181}
+  .guest-event-date p {margin-top:0}
+  .guest-event-tag {margin-top:0}
+  .guest-activity-grid {grid-template-columns:minmax(0,1fr)}
+  .guest-story {grid-template-columns:minmax(0,1fr)}
+  .guest-story-art {border-inline-start:0;border-top:1px solid #b79b68}
+  .guest-author-art {max-height:340px}
+}
+@media(forced-colors:active) {
+  .guest-section-heading::before {height:0;border-top:1px solid}
+  .guest-header,.guest-footer,.guest-offer-links .guest-primary {border-image:none}
+}
+
+.guest-house-photo img {
+  width:100%;
+  aspect-ratio:auto;
+  height:auto;
+}
+.guest-house-photo figcaption {
+  padding-top:7px;
+  font-size:var(--zr-type-support);
+}
+@media(max-width:700px) {
+  .guest-house-photo {width:100%}
+}
+
+.guest-event {
+  border-color:#a78b63;
+  border-top-color:#ead4a7;
+  box-shadow:0 6px 16px #533c2518,inset 0 0 0 1px #f9ead1;
+}
+.guest-event-date {
+  background:linear-gradient(125deg,#c4a676 0%,#ead8b3 46%,#cfb285 73%,#dfc9a0 100%);
+}
+.guest-proposal {
+  grid-column:1/-1;
+  display:grid;
+  gap:6px;
+  max-width:650px;
+  padding-top:20px;
+  border-top:1px solid #907650;
+}
+.guest-proposal h3 {color:#f3d9a5;font:400 var(--zr-type-panel)/var(--zr-leading-heading) var(--guest-body-type)}
+.guest-proposal label {margin-top:8px}
+.guest-proposal :is(input,select,textarea) {
+  width:100%;
+  padding:9px 11px;
+  border:1px solid #c7ad7c;
+  border-radius:2px;
+  background:#fcf6e9;
+  color:#292016;
+  font:inherit;
+}
+.guest-proposal .guest-primary {justify-self:start;margin-top:8px;cursor:pointer}

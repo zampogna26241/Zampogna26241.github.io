@@ -1,0 +1,26 @@
+/* Zampogna Recovery | Brand foundations v1 | 2026-11-02 */
+:root {
+  --zr-ink: #111611;
+  --zr-deep-forest: #0B100D;
+  --zr-forest: #1B3027;
+  --zr-gold: #DBB977;
+  --zr-cream: #F3EDDF;
+  --zr-paper: #EEE8D9;
+  --zr-action: #193B2C;
+  --zr-muted: #D0D2C5;
+  --zr-rule: #776344;
+  --zr-heading: Georgia, "Times New Roman", serif;
+  --zr-body: "Segoe UI", system-ui, sans-serif;
+  --zr-display: "Book Antiqua", Palatino, "Palatino Linotype", Georgia, serif;
+  --zr-type-section: clamp(2.375rem, 4.8vw, 4.25rem);
+  --zr-type-feature: clamp(1.75rem, 3.4vw, 2.75rem);
+  --zr-type-panel: clamp(1.625rem, 2.65vw, 2.25rem);
+  --zr-type-subheading: clamp(1.25rem, 2vw, 1.625rem);
+  --zr-type-lead: clamp(1.125rem, 1.6vw, 1.25rem);
+  --zr-type-body: 1rem;
+  --zr-type-support: .875rem;
+  --zr-type-meta: .75rem;
+  --zr-leading-body: 1.6;
+  --zr-leading-heading: 1.15;
+  --zr-focus: #FFE09B;
+}

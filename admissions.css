@@ -1,0 +1,20 @@
+.admissions-shell { padding-block: clamp(32px, 7vw, 96px); }
+.admissions-panel {
+  max-width: 44rem;
+  margin-inline: auto;
+  padding: clamp(22px, 5vw, 52px);
+  border-block-start: 3px solid #9c8053;
+  background: var(--mat);
+  overflow-wrap: anywhere;
+}
+.admissions-panel h1 { font: 400 clamp(2.2rem, 5vw, 3.7rem)/1.08 var(--display); }
+.admissions-panel h2 { margin-top: 1.8rem; font: 400 1.65rem/1.15 var(--display); }
+.admissions-panel p, .admissions-panel form { margin-block: 1rem; }
+.admissions-panel ol { padding-inline-start: 1.4rem; }
+.admissions-panel li + li { margin-top: .6rem; }
+.admissions-panel .house-email { font-size: clamp(1.15rem, 3vw, 1.4rem); font-weight: bold; color: var(--zr-forest); }
+.admissions-panel .return-link { margin-block: 1.7rem 0; padding-top: 1rem; border-top: 1px solid var(--rule); }
+.admissions-panel label { font-weight: bold; }
+.admissions-panel input { display: block; box-sizing: border-box; width: 100%; margin: .35rem 0 .8rem; padding: .65rem; font: inherit; }
+.admissions-panel .button { border: 0; cursor: pointer; }
+.admissions-panel [hidden], #setup-status:empty { display: none; }

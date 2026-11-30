@@ -1,0 +1,212 @@
+.makers-hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .75fr);
+  align-items: center;
+  gap: clamp(24px, 6vw, 88px);
+  padding-block: clamp(36px, 5vw, 72px);
+}
+
+.makers-hero h1 { margin-top: 0; }
+.makers-hero h1 em { display: inline; }
+
+.makers-hero-photo {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid #b4996b;
+  border-radius: 125px 125px 0 0;
+  background: #2a251e;
+}
+
+.makers-hero-photo img {
+  display: block;
+  width: 100%;
+  height: clamp(220px, 25vw, 355px);
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+.makers-stories { padding-block: clamp(38px, 5vw, 72px); }
+.makers-stories h2, .makers-contact h2 {
+  margin: 0;
+  color: #32271d;
+  font: 400 clamp(30px, 4vw, 52px)/1.05 var(--guest-body-type);
+  letter-spacing: -.025em;
+}
+
+.makers-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+  gap: clamp(16px, 2.5vw, 30px);
+  margin-top: clamp(19px, 3vw, 33px);
+}
+
+.makers-card {
+  display: flex;
+  flex-direction: column;
+  background: #faf3e5;
+  border: 1px solid #bda680;
+}
+
+.makers-art {
+  display: grid;
+  place-items: center;
+  height: 148px;
+  overflow: hidden;
+  background: #f4ebda;
+  border-bottom: 1px solid #bda680;
+}
+
+.makers-logo img {
+  display: block;
+  width: auto;
+  max-width: 70%;
+  max-height: 82px;
+  object-fit: contain;
+}
+
+.makers-logo-light { background: #fff; }
+.makers-logo-spot img { max-height: 116px; }
+
+.makers-woodturning img {
+  display: block;
+  width: 100%;
+  height: 148px;
+  object-fit: cover;
+  object-position: 50% 51%;
+}
+
+.makers-card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 10px;
+  padding: clamp(17px, 2vw, 26px);
+}
+
+.makers-card h3 {
+  margin: 0;
+  color: #32271d;
+  font: 400 clamp(24px, 2.5vw, 31px)/1.1 var(--guest-body-type);
+}
+
+.makers-card p, .makers-contact p { margin: 0; }
+.makers-card a {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  min-height: 44px;
+  margin-top: auto;
+  color: #35533f;
+  font-weight: 700;
+  text-underline-offset: 4px;
+}
+
+.makers-thanks {
+  margin-top: clamp(36px, 5vw, 64px);
+}
+
+.makers-thanks h3 {
+  margin: 0;
+  color: #32271d;
+  font: 400 clamp(27px, 3.5vw, 40px)/1.1 var(--guest-body-type);
+}
+
+.makers-thanks-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 27rem), 1fr));
+  gap: 1rem;
+  margin: clamp(18px, 2.5vw, 30px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.makers-thanks-list li {
+  min-width: 0;
+  padding: clamp(18px, 2vw, 28px);
+  background: #faf3e5;
+  border: 1px solid #bda680;
+  border-top: 3px solid #aa8d61;
+}
+
+.makers-thanks-list h4 {
+  margin: 0;
+  font: 400 clamp(23px, 2.3vw, 30px)/1.15 var(--guest-body-type);
+}
+
+.makers-thanks-list h4 a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.25rem;
+  min-height: 44px;
+  color: #35533f;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .16em;
+}
+
+.makers-thanks-list h4 a > span:first-child {
+  flex: 1 1 8.5rem;
+}
+
+.makers-thanks-list a:hover { color: #1b3927; }
+.makers-thanks-list a:focus-visible { outline: 2px solid #35533f; outline-offset: 5px; }
+
+.thanks-mark {
+  display: grid;
+  place-items: center;
+  width: 8.5rem;
+  height: 3.75rem;
+  padding: .45rem .6rem;
+  box-sizing: border-box;
+  background: #fff;
+}
+
+.thanks-mark-dark { background: #192323; }
+
+.thanks-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.makers-thanks-list p { margin: .7rem 0 0; }
+
+.makers-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 36px;
+  padding-block: clamp(24px, 4vw, 44px);
+  border-top: 1px solid #aa8d61;
+}
+
+.makers-contact p { margin-top: 8px; }
+.makers-contact .guest-primary {
+  color: #f7edde;
+  background: #253f32;
+  border-color: #253f32;
+}
+.makers-contact .guest-primary:hover { background: #375643; }
+
+@media (max-width: 620px) {
+  .makers-hero-inner { grid-template-columns: minmax(0, 1fr); }
+  .makers-hero-photo { border-radius: 75px 75px 0 0; }
+}
+
+.makers-logo-sand-stew img { width:132px; max-width:70%; max-height:132px; }
+.makers-card .makers-gift-date { font-size:1rem; color:#64513b; }
+
+.makers-card > .makers-logo-link {
+  display:grid;
+  align-self:stretch;
+  flex:none;
+  width:100%;
+  min-height:148px;
+  margin:0;
+  text-decoration:none;
+}
+.makers-logo-link:focus-visible { outline:3px solid #35533f; outline-offset:-4px; }

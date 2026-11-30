@@ -1,0 +1,18 @@
+.classroom { padding-block: clamp(30px, 5vw, 80px); }
+.classroom-layout { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, .8fr); align-items: start; gap: clamp(30px, 6vw, 90px); }
+.classroom-status { color: var(--brick); font-weight: 700; }
+.classroom h1 { margin: .2rem 0 1rem; font: 400 clamp(2.65rem, 5.4vw, 5rem)/1.04 var(--display); color: var(--zr-forest); }
+.classroom-intro { max-width: 60ch; font-size: var(--zr-type-lead); }
+.classroom h2 { margin: 2rem 0 .75rem; font: 400 var(--zr-type-panel)/1.15 var(--display); }
+.classroom-lessons > div { padding-block: .85rem; border-top: 1px solid var(--rule); }
+.classroom-lessons dt { margin-bottom: .18rem; font-weight: 700; color: var(--zr-forest); }
+.workshop-photo { padding: clamp(10px, 1.5vw, 20px); background: var(--mat); border: 1px solid var(--rule); }
+.workshop-photo img { display: block; width: 100%; height: auto; }
+.workshop-photo figcaption { margin: .8rem .2rem .25rem; }
+.workshop-photo a { display: inline-block; }
+.classroom a { color: var(--zr-forest); }
+.classroom-back { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); }
+@media(max-width: 720px) {
+  .classroom-layout { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+  .workshop-photo { max-width: 26rem; }
+}
