@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="384" height="384" viewBox="0 0 384 384">
+  <filter id="plaster" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency=".045" numOctaves="3" stitchTiles="stitch" seed="12" result="plaster-grain"/>
+    <feTurbulence type="fractalNoise" baseFrequency=".38" numOctaves="2" stitchTiles="stitch" seed="4" result="fine-grain"/>
+    <feComposite in="plaster-grain" in2="fine-grain" operator="arithmetic" k1="0" k2=".78" k3=".22" k4="0" result="surface"/>
+    <feDiffuseLighting in="surface" lighting-color="#f3eddf" surfaceScale="4.2" diffuseConstant="1">
+      <feDistantLight azimuth="225" elevation="50"/>
+    </feDiffuseLighting>
+  </filter>
+  <rect width="384" height="384" fill="#f3eddf" filter="url(#plaster)" opacity=".78"/>
+</svg>
