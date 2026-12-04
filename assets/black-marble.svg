@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="stone" cx=".74" cy=".15" r=".92">
+      <stop stop-color="#292a2d"/>
+      <stop offset=".57" stop-color="#17181b"/>
+      <stop offset="1" stop-color="#0e0f11"/>
+    </radialGradient>
+    <linearGradient id="vein" x1="0" y1=".9" x2="1" y2=".05" gradientUnits="objectBoundingBox">
+      <stop stop-color="#6f7074"/>
+      <stop offset=".35" stop-color="#404145"/>
+      <stop offset=".6" stop-color="#909196"/>
+      <stop offset="1" stop-color="#54565a"/>
+    </linearGradient>
+    <filter id="flow" x="-.12" y="-.25" width="1.24" height="1.5">
+      <feTurbulence type="fractalNoise" baseFrequency=".008 .019" numOctaves="3" seed="21" result="drift"/>
+      <feDisplacementMap in="SourceGraphic" in2="drift" scale="57" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".19" numOctaves="3" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <path id="v1" d="M-65 464C100 447 161 439 247 394S354 324 445 319 582 331 653 287 732 207 824 196 944 204 1016 158 1109 103 1188 84 1309 48 1506-13"/>
+    <path id="v2" d="M-31 533C97 486 151 512 256 478S416 410 536 405 659 394 747 347 822 299 907 289 1040 292 1094 253 1189 204 1265 197 1394 174 1470 116"/>
+    <path id="v3" d="M-16 266C96 270 143 233 236 210S379 205 474 165 596 111 670 108 755 109 824 73 919 39 1028-30"/>
+  </defs>
+  <path d="M0 0h1440v520H0z" fill="url(#stone)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#flow)" opacity=".34">
+    <g stroke="#7c7d83">
+      <use href="#v1" stroke-width="26" opacity=".18"/>
+      <use href="#v2" stroke-width="18" opacity=".14"/>
+      <use href="#v3" stroke-width="14" opacity=".09"/>
+    </g>
+    <g stroke="url(#vein)">
+      <use href="#v1" stroke-width="3.1" opacity=".55"/>
+      <use href="#v2" stroke-width="2.4" opacity=".44"/>
+      <use href="#v3" stroke-width="2.2" opacity=".35"/>
+    </g>
+    <g stroke="#a5a6ab" opacity=".23" stroke-width="1">
+      <use href="#v1" transform="translate(0 -7)"/>
+      <use href="#v2" transform="translate(0 6)"/>
+      <path d="M253 390c32-39 29-53 65-67s75-6 119-28 59-56 112-70M724 236c31-48 39-79 84-98s85-15 114-40M1035 147c37 8 52 21 89 14s63-21 105-29M414 435c52-5 87 10 144-6s78-40 119-56M67 251c41 7 80 17 114 10s76-38 117-41"/>
+    </g>
+  </g>
+  <path d="M0 0h1440v520H0z" filter="url(#grain)" opacity=".064"/>
+</svg>
