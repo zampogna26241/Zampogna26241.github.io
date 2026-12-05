@@ -28,7 +28,7 @@
 .makers-stories { padding-block: clamp(38px, 5vw, 72px); }
 .makers-stories h2, .makers-contact h2 {
   margin: 0;
-  color: #32271d;
+  color: var(--zr-forest);
   font: 400 clamp(30px, 4vw, 52px)/1.05 var(--guest-body-type);
   letter-spacing: -.025em;
 }
@@ -43,8 +43,8 @@
 .makers-card {
   display: flex;
   flex-direction: column;
-  background: #faf3e5;
-  border: 1px solid #bda680;
+  background: var(--zr-card);
+  border: 1px solid var(--zr-border);
 }
 
 .makers-art {
@@ -85,7 +85,7 @@
 
 .makers-card h3 {
   margin: 0;
-  color: #32271d;
+  color: var(--zr-forest);
   font: 400 clamp(24px, 2.5vw, 31px)/1.1 var(--guest-body-type);
 }
 
@@ -107,7 +107,7 @@
 
 .makers-thanks h3 {
   margin: 0;
-  color: #32271d;
+  color: var(--zr-forest);
   font: 400 clamp(27px, 3.5vw, 40px)/1.1 var(--guest-body-type);
 }
 
@@ -123,8 +123,8 @@
 .makers-thanks-list li {
   min-width: 0;
   padding: clamp(18px, 2vw, 28px);
-  background: #faf3e5;
-  border: 1px solid #bda680;
+  background: var(--zr-card);
+  border: 1px solid var(--zr-border);
   border-top: 3px solid #aa8d61;
 }
 
@@ -187,8 +187,8 @@
 .makers-contact p { margin-top: 8px; }
 .makers-contact .guest-primary {
   color: #f7edde;
-  background: #253f32;
-  border-color: #253f32;
+  background: var(--zr-action);
+  border-color: var(--zr-action);
 }
 .makers-contact .guest-primary:hover { background: #375643; }
 
