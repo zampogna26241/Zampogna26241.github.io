@@ -31,3 +31,33 @@
 .wvu-photo-section .harvest-gallery {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .wvu-photo-section .harvest-frame img {width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--zr-paper)}
 @media(max-width:760px){.support-grid,.support-impact,.wvu-photo-section .harvest-gallery {grid-template-columns:minmax(0,1fr)}.site-nav{gap:2px 12px}.admissions-nav{width:100%}.support-grid li{padding:16px}}
+
+/* Heritage brand finishing standards — shared across the site. */
+:root {--zr-radius:4px;--zr-shadow:0 4px 14px #11161114}
+@media screen {
+.guest-header,.masthead:not(.home-masthead) {background-color:var(--zr-forest);border-bottom:2px solid var(--zr-gold)}
+.masthead:not(.home-masthead) {background-image:linear-gradient(110deg,#1b3027ed,#0b100de0),url("assets/coal-masthead.svg")}
+.guest-header nav a:not(.site-apply),.admissions-nav a:not(.site-apply) {color:var(--zr-cream)}
+.guest-header nav a:not(.site-apply):hover,.guest-header nav a[aria-current="page"]:not(.site-apply) {color:var(--zr-gold-light)}
+.site-nav .site-apply,.home-masthead #nav .nav-action,.home-masthead .masthead-apply {background:var(--zr-gold);color:var(--zr-deep-forest);border:1px solid var(--zr-gold);border-radius:var(--zr-radius);font:700 .95rem/1.35 var(--zr-body);min-height:44px;text-shadow:none}
+.site-nav .site-apply:hover,.home-masthead #nav .nav-action:hover,.home-masthead .masthead-apply:hover {background:var(--zr-gold-light);color:var(--zr-deep-forest)}
+.support-button,.button,.guest-primary,.makers-contact .guest-primary {border-radius:var(--zr-radius)}
+.program-card,.makers-card,.support-grid li {border-color:var(--zr-border);box-shadow:var(--zr-shadow)}
+.guest-footer,.footer,.house-home #site-footer,.brand-footer {background-color:var(--zr-forest);color:var(--zr-cream);border-top:2px solid var(--zr-gold)}
+.guest-footer a,.guest-footer-identity p {color:var(--zr-cream)}
+.brand-footer {padding-block:28px}
+.brand-footer a {color:var(--zr-gold-light)}
+.brand-signature {display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.brand-signature img {width:56px;height:56px;object-fit:contain}
+.brand-signature strong {display:block;font:400 1.45rem/1.2 var(--zr-heading)}
+.brand-signature .brand-motto,.brand-motto {display:block;color:var(--zr-gold-light);font:600 .72rem/1.5 var(--zr-inscription);letter-spacing:.10em;margin-top:5px}
+.guest-wordmark .header-motto {display:block;margin-top:6px;font:600 .66rem/1.45 var(--zr-inscription);letter-spacing:.07em;color:var(--zr-gold-light)}
+.brand-footer-links {display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
+.brand-footer-links a {display:inline-flex;align-items:center;min-height:44px}
+.site-nav a:focus-visible,.brand-footer a:focus-visible,.guest-footer a:focus-visible {outline:3px solid var(--zr-focus);outline-offset:4px}
+.support-section a:not(.support-button):focus-visible,.support-button:focus-visible {outline:3px solid var(--zr-brick);outline-offset:4px}
+.support-hero .support-button:focus-visible {outline-color:var(--zr-focus)}
+}
+@media (forced-colors:active) {
+.site-nav .site-apply,.support-button,.guest-primary {border:1px solid ButtonText}
+}
