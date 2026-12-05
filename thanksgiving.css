@@ -1,0 +1,43 @@
+/* Thanksgiving feature and accessible photo viewer.
+   Reconstructed for the existing gallery markup. */
+.thanksgiving-story.guest-visit {
+  display:block; min-width:0; overflow:hidden;
+  margin:0 0 clamp(32px,5vw,64px);
+  border:1px solid #b7a181;
+  background:#fbf5e9;
+  color:#30251b;
+  box-shadow:0 8px 24px #533c2518;
+}
+.harvest-greeting {display:block;width:100%;height:auto;}
+.thanksgiving-copy {padding:clamp(18px,4vw,48px);max-width:82ch;margin-inline:auto;}
+.thanksgiving-copy h3 {font:700 clamp(1.6rem,3vw,2.6rem)/1.16 var(--guest-body-type,Georgia,serif);color:#51341d;margin:.55em 0 .65em;}
+.thanksgiving-copy h4 {color:#51341d;margin:1.15em 0 .45em;}
+.thanksgiving-copy p+p {margin-top:1em;}
+.thanksgiving-copy .guest-story-meta {color:#68472c;}
+.thanksgiving-copy .guest-story-lede {font-size:1.14em;line-height:1.5;}
+.thanksgiving-copy a {color:#67421f;text-decoration:underline;}
+.thanksgiving-copy .thanksgiving-closing {font-style:italic;color:#68472c;border-top:1px solid #c7ad83;padding-top:1em;margin-top:1.4em;}
+.harvest-gallery-heading {border-top:1px solid #c7ad83;padding:clamp(16px,3vw,32px) clamp(16px,3vw,32px) 0;}
+.harvest-gallery-heading h4 {font:700 clamp(1.4rem,2.6vw,2rem)/1.2 var(--guest-body-type,Georgia,serif);color:#51341d;margin:0;}
+.harvest-gallery-heading p,.harvest-gallery-note {font-size:.95rem;color:#674d36;}
+.harvest-gallery-note {padding:0 clamp(16px,3vw,32px);margin:.5rem 0 0;}
+.harvest-gallery {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,20px);align-items:start;padding:clamp(16px,3vw,32px);}
+.harvest-frame {margin:0;min-width:0;}
+.harvest-gallery .harvest-frame {padding:5px;background:#fffaf0;border:1px solid #c7ad83;box-shadow:0 2px 6px #50381c18;}
+.harvest-photo {display:block;cursor:zoom-in;}
+.harvest-photo:focus-visible,.harvest-viewer button:focus-visible,.harvest-viewer a:focus-visible {outline:3px solid #b86c20;outline-offset:3px;}
+.harvest-crop {display:block;position:relative;width:100%;aspect-ratio:var(--photo-ratio,1.333333);overflow:hidden;background:#e4d4b9;}
+.harvest-crop img {display:block;position:absolute;width:var(--photo-width,100%);height:var(--photo-height,100%);left:var(--photo-left,0%);top:var(--photo-top,0%);max-width:none;max-height:none;object-fit:fill;filter:var(--photo-filter,none);}
+.harvest-viewer {box-sizing:border-box;width:min(94vw,980px);max-width:94vw;max-height:92vh;max-height:92dvh;margin:auto;padding:clamp(12px,2.5vw,24px);border:1px solid #c7ad83;border-radius:6px;background:#211c16;color:#fff5e6;overflow:auto;}
+.harvest-viewer:not([open]) {display:none;}
+.harvest-viewer::backdrop {background:#090705dc;}
+.harvest-viewer-top,.harvest-viewer-controls {display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;}
+.harvest-viewer-top p,.harvest-viewer-caption {margin:0;}
+.harvest-viewer-stage {display:grid;place-items:center;margin:12px 0;}
+.harvest-viewer-stage .harvest-frame {width:min(100%,calc(56vh * var(--photo-ratio,1.333333)));width:min(100%,calc(56dvh * var(--photo-ratio,1.333333)));}
+.harvest-viewer-caption {line-height:1.4;margin-bottom:12px;}
+.harvest-viewer button,.harvest-viewer-controls a {display:inline-flex;align-items:center;justify-content:center;min-height:44px;box-sizing:border-box;padding:8px 12px;border:1px solid #c7ad83;border-radius:3px;background:#f1dfbf;color:#30251b;font:inherit;cursor:pointer;}
+.harvest-viewer-controls a {text-decoration:underline;}
+.harvest-viewer button:hover,.harvest-viewer-controls a:hover {background:#fff4de;}
+@media(max-width:850px){.harvest-gallery {grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:580px){.harvest-gallery {grid-template-columns:repeat(2,minmax(0,1fr));}.harvest-viewer-controls {justify-content:flex-start;}.thanksgiving-copy .guest-activity-grid {grid-template-columns:minmax(0,1fr);}}
